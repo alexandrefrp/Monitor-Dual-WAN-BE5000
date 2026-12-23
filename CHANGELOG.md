@@ -1,24 +1,74 @@
-# Histórico de versões
+# Histórico de alterações — Monitor Dual WAN BE5000
 
-Este resumo foi reconstruído a partir dos scripts disponíveis e das decisões/testes registrados durante o desenvolvimento. Nem todas as versões históricas tiveram validação independente em todos os firmwares.
+Este arquivo registra a evolução do Monitor Dual WAN desenvolvido para o roteador Xiaomi BE5000.
 
-- **V1** — monitoramento inicial das conexões WAN.
-- **V2** — consulta periódica, notificações e histórico CSV.
-- **V3** — tratamento de sessão expirada e solicitação de nova autenticação.
-- **V4** — autenticação automática com senha protegida localmente pelo Windows (DPAPI).
-- **V5** — testes externos de conectividade, latência, perda e jitter.
-- **V6** — logs separados por notebook e compartilhamento via OneDrive.
-- **V6.1** — resumo do último registro compartilhado entre notebooks.
-- **V7 a V7.3** — painel gráfico Windows Forms e correções de estabilidade/tratamento de erros.
-- **V8** — painel textual no próprio PowerShell, sem janela gráfica separada.
-- **V8.1** — correções na sincronização entre notebooks.
-- **V8.2** — ajustes de estabilidade e tratamento de valores numéricos/locale.
-- **V8.3** — otimizações para reduzir trabalho repetitivo e melhorar a execução do painel.
-- **V8.4** — log orientado a eventos, mantendo falhas e recuperação/normalização, além de um arquivo de estado atual para leitura do outro notebook.
+## V8.4 — Registro orientado a eventos
 
-## Próximas melhorias sugeridas
+- Otimização do sistema de registros.
+- Priorização de eventos de falha e recuperação.
+- Redução do volume de gravação dos arquivos de log.
+- Manutenção do registro mais recente para sincronização entre notebooks.
+- Preservação dos recursos de monitoramento das duas WANs.
 
-- Testes automatizados e validação em diferentes versões de firmware.
-- Separar configuração local de código-fonte.
-- Documentar claramente o formato dos arquivos de sincronização.
-- Medir CPU/memória em diferentes computadores e intervalos.
+## V8.3 — Monitoramento e desempenho
+
+- Evolução do monitoramento das conexões.
+- Ajustes de desempenho e funcionamento.
+- Melhorias na apresentação das informações.
+
+## V8.2 — Evolução do monitor
+
+- Ajustes no monitoramento das interfaces WAN.
+- Melhorias na apresentação dos resultados dos testes externos.
+
+## V8.1 — Melhorias incrementais
+
+- Correções e ajustes no monitor.
+- Evolução da estrutura do código.
+
+## V8 — Consolidação do monitor
+
+- Consolidação dos recursos de monitoramento.
+- Evolução da integração entre os notebooks.
+
+## V7 — Painel integrado
+
+- Evolução da apresentação das informações.
+- Integração do monitoramento em uma execução unificada.
+
+## V6 — Sincronização entre notebooks
+
+- Integração com pasta compartilhada do OneDrive.
+- Arquivos de registro independentes por notebook.
+- Consulta das informações mais recentes do outro equipamento.
+
+## V5 — Testes externos
+
+- Testes de conectividade com servidores externos.
+- Cálculo de ping médio, perda de pacotes e jitter.
+- Alertas após falhas consecutivas.
+
+## V4 — Autenticação automática
+
+- Evolução do processo de autenticação no roteador.
+- Armazenamento protegido da credencial utilizando recursos do Windows.
+
+## V3 — Gerenciamento de sessão
+
+- Tratamento de expiração de sessão.
+- Melhorias na recuperação da autenticação.
+
+## V2 — Notificações e histórico
+
+- Inclusão de notificações do Windows.
+- Registro histórico das ocorrências.
+
+## V1 — Versão inicial
+
+- Primeira implementação do monitoramento Dual WAN.
+
+---
+
+**Versão de referência atual: V8.4**
+
+As versões anteriores são mantidas na pasta `versoes` para consulta histórica.
