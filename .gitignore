@@ -1,0 +1,23 @@
+# Logs e dados gerados em execução
+*.csv
+*.json
+*.log
+historico-*/
+eventos-*/
+logs/
+
+# Credenciais e segredos locais
+*senha*
+*credential*
+*.dpapi
+*.dpapi.xml
+*.secret
+.env
+.env.*
+
+# Configurações locais e arquivos temporários
+config.local.*
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
